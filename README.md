@@ -65,7 +65,7 @@ Together these modules implement the complete ARC4 decryption process using a 24
              Recovered Plaintext
 ```
 
-Multiple cracking engines operate concurrently to reduce brute-force search time by partitioning the key space across independent hardware accelerators.
+Multiple cracking engines operate concurrently by partitioning the 24-bit key space across independent hardware accelerators. This parallel architecture reduced complete key-search time from approximately 90 seconds for a single-core implementation to under 40 seconds using a dual-core cracking engine.
 
 ---
 
