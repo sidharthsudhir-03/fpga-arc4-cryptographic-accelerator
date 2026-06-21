@@ -130,6 +130,24 @@ Features:
 
 ---
 
+## Implementation Results
+
+The design was successfully synthesized, placed, routed, and deployed on the Intel DE1-SoC FPGA platform.
+
+| Metric             | Value                     |
+| ------------------ | ------------------------- |
+| FPGA Platform      | Intel DE1-SoC (Cyclone V) |
+| Logic Utilization  | 4,926 ALMs (15%)          |
+| Registers          | 4,854                     |
+| Block Memory Usage | 12,288 bits (<1%)         |
+| RAM Blocks         | 6                         |
+| DSP Blocks         | 0                         |
+| Worst Setup Slack  | 10.533 ns                 |
+| Worst Hold Slack   | 0.157 ns                  |
+| Timing Closure     | Passed                    |
+
+---
+
 ## Verification
 
 The design was verified through simulation and FPGA deployment.
